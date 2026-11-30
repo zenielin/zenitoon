@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아파서 퇴사했는데 실업급여가 안 된다고요? | 제니툰</title>
+<meta property="og:title" content="제니툰 · 아파서 퇴사했는데 실업급여가 안 된다고요?">
+<meta property="og:image" content="../thumbs/025.png">
+<link rel="icon" href="../favicon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#ffd23f">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="제니툰">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'GmarketSans';src:url('../fonts/GmarketSansBold.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{
+  --paper:#fbf6ea; --paper2:#fffdf7; --ink:#161616; --sub:#4a4a4a;
+  --red:#e2403a; --blue:#2f6fd6; --yellow:#ffd23f; --green:#2e9e6a; --soft:#f1e7cf;
+  --shadow:#161616;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#1d1b17; --paper2:#262420; --ink:#f2ede1; --sub:#c9c2b2;
+    --soft:#34302a; --shadow:#000;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#1d1b17; --paper2:#262420; --ink:#f2ede1; --sub:#c9c2b2;
+  --soft:#34302a; --shadow:#000;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:'Gowun Dodum',sans-serif;line-height:1.65;font-size:16px}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 40px}
+h1,h2,h3{font-family:'GmarketSans',sans-serif;font-weight:400;margin:0;letter-spacing:.5px;line-height:1.25}
+.ep{background:var(--paper2);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--shadow);margin:0 6px 30px 0;padding:20px 18px 22px;border-radius:6px}
+.eptag{display:inline-block;background:var(--ink);color:var(--paper2);font-family:'GmarketSans';padding:3px 12px;border-radius:3px;font-size:14px;letter-spacing:1px}
+.ep h2{font-size:26px;margin:8px 0 2px}
+.ep .subt{color:var(--sub);margin:0 0 14px;font-size:14px}
+/* cover */
+.cover{background:var(--yellow);color:#161616;text-align:center;position:relative;overflow:hidden}
+.cover .burst{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 0% 50%,rgba(255,255,255,.42) 0 2.5deg,transparent 2.5deg 8deg) left/50% 100% no-repeat,repeating-conic-gradient(from 0deg at 100% 50%,rgba(255,255,255,.42) 0 2.5deg,transparent 2.5deg 8deg) right/50% 100% no-repeat;-webkit-mask-image:linear-gradient(90deg,#000,transparent 42%,transparent 58%,#000);mask-image:linear-gradient(90deg,#000,transparent 42%,transparent 58%,#000);z-index:0}
+.cover>*{position:relative;z-index:1}
+.cover h1{font-size:38px;margin:10px 0 6px;text-shadow:3px 3px 0 #fff}
+.cover .kick{font-family:'Jua';font-size:17px}
+.cover .by{font-size:13px;margin-top:10px}
+.cover .cast{display:flex;justify-content:center;gap:6px;margin:14px 0 6px;flex-wrap:wrap}
+.cover .cast svg{width:78px;height:78px;background:#fff;border:3px solid #161616;border-radius:50%}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.num{background:#fff;border:2.5px solid #161616;border-radius:6px;padding:8px 4px}
+.num b{display:block;font-family:'GmarketSans';font-size:26px;color:var(--red);line-height:1.1}
+.num span{font-size:12px}
+/* panels */
+.g4{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.panel{border:2.5px solid var(--ink);background:var(--paper);border-radius:4px;padding:10px;position:relative;min-width:0}
+.panel.wide{grid-column:1/-1}
+.panel .cap{font-family:'GmarketSans';font-size:13px;background:var(--yellow);color:#161616;display:inline-block;padding:1px 8px;border:2px solid var(--ink);margin-bottom:6px}
+.panel .fx{position:absolute;right:8px;top:4px;font-family:'GmarketSans';color:var(--red);font-size:20px;transform:rotate(8deg)}
+/* scene */
+.scene{display:flex;align-items:flex-start;gap:8px;margin:8px 0}
+.scene.rev{flex-direction:row-reverse}
+.who{flex:0 0 64px;text-align:center;font-size:12px;color:var(--sub)}
+.who svg{width:62px;height:62px;border:2.5px solid var(--ink);border-radius:50%;background:#fff;display:block;margin:0 auto 2px}
+.bub{position:relative;background:#fff;color:#161616;border:2.5px solid var(--ink);border-radius:16px;padding:8px 12px;font-family:'Jua';font-size:17px;line-height:1.5;flex:1;min-width:0}
+.bub:before{content:"";position:absolute;left:-11px;top:16px;border:9px solid transparent;border-right-color:var(--ink);border-left:0}
+.bub:after{content:"";position:absolute;left:-7px;top:18px;border:7px solid transparent;border-right-color:#fff;border-left:0}
+.rev .bub:before{left:auto;right:-11px;border-right-color:transparent;border-left:9px solid var(--ink);border-right:0}
+.rev .bub:after{left:auto;right:-7px;border-right-color:transparent;border-left:7px solid #fff;border-right:0}
+.bub.shout{border-radius:4px;background:var(--yellow);font-size:18px}
+.bub.shout:after{border-right-color:var(--yellow)}
+.rev .bub.shout:after{border-left-color:var(--yellow)}
+.bub small{display:block;color:#666;font-family:'Gowun Dodum';font-size:12.5px;margin-top:2px}
+/* boxes */
+.box{border:2.5px dashed var(--ink);border-radius:6px;padding:10px 14px;margin:12px 0;background:var(--paper)}
+.box h3{font-size:17px;margin-bottom:6px}
+.box ul,.box ol{margin:0;padding-left:20px}
+.box li{margin:3px 0}
+.box.red{border-style:solid;border-color:var(--red)}
+.box.blue{border-style:solid;border-color:var(--blue)}
+.law{background:var(--soft);border-left:6px solid var(--blue);padding:10px 14px;font-size:14px;margin:12px 0;border-radius:0 6px 6px 0}
+.law b{color:var(--blue)}
+mark{background:var(--yellow);color:#161616;padding:0 3px}
+/* bars */
+.bars{margin:6px 0 4px}
+.bar{display:grid;grid-template-columns:110px 1fr 54px;align-items:center;gap:8px;margin:7px 0;font-size:14px}
+.bar .tr{height:20px;border:2px solid var(--ink);border-radius:3px;background:var(--paper)}
+.bar .fl{height:100%;background:var(--blue)}
+.bar .fl.r{background:var(--red)}.bar .fl.y{background:var(--yellow)}.bar .fl.g{background:var(--green)}
+.bar b{font-family:'GmarketSans';font-weight:400;text-align:right}
+/* timeline */
+.tl{list-style:none;margin:6px 0;padding:0 0 0 22px;border-left:4px solid var(--ink)}
+.tl li{position:relative;margin:0 0 12px;padding-left:6px}
+.tl li:before{content:"";position:absolute;left:-33px;top:4px;width:16px;height:16px;background:var(--yellow);border:3px solid var(--ink);border-radius:50%}
+.tl li.now:before{background:var(--red)}
+.tl .d{font-family:'GmarketSans';font-size:14px;color:var(--red)}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;align-items:stretch;margin:8px 0}
+.flow div{border:2.5px solid var(--ink);border-radius:5px;padding:8px 4px;text-align:center;font-size:13px;background:var(--paper);font-family:'Jua';display:flex;align-items:center;justify-content:center;min-width:0}
+.flow div.k{background:var(--yellow);color:#161616}
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{border:2px solid var(--ink);border-radius:20px;padding:2px 10px;font-size:13px;background:var(--paper)}
+.chip.hl{background:var(--red);color:#fff;border-color:var(--red)}
+/* number cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.card{border:2.5px solid var(--ink);border-radius:6px;padding:10px;text-align:center;background:var(--paper)}
+.card b{font-family:'GmarketSans';font-size:30px;font-weight:400;display:block;color:var(--blue);line-height:1.1}
+.card span{font-size:13px}
+/* checklist */
+.chk{list-style:none;padding:0;margin:6px 0}
+.chk li{border:2px solid var(--ink);border-radius:5px;padding:8px 10px 8px 40px;margin:7px 0;position:relative;background:var(--paper);font-size:14px}
+.chk li:before{content:"";position:absolute;left:10px;top:9px;width:18px;height:18px;border:2.5px solid var(--ink);border-radius:3px;background:#fff}
+.chk li b{color:var(--red)}
+.tagline{font-size:13px;color:var(--sub)}
+.quote{text-align:center;font-family:'Jua';font-size:19px;margin:14px 0 4px}
+.src{font-size:12px;color:var(--sub);border-top:2px dashed var(--ink);margin-top:14px;padding-top:8px}
+.theme-btn{position:fixed;right:12px;bottom:12px;z-index:9;border:2.5px solid var(--ink);background:var(--paper2);color:var(--ink);font-family:'Jua';border-radius:20px;padding:4px 12px;cursor:pointer}
+@media (max-width:540px){
+  .g4{grid-template-columns:1fr}
+  .cover h1{font-size:30px}
+  .ep h2{font-size:22px}
+  .nums,.cards{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:1fr}
+  .flow div{padding:6px}
+  .bar{grid-template-columns:86px 1fr 46px;font-size:13px}
+  .cover .cast svg{width:60px;height:60px}
+}
+@media (min-width:1024px){.wrap{max-width:960px}body{font-size:18px}.bub{font-size:19px}.ep h2{font-size:30px}.who{flex-basis:80px}.who svg{width:76px;height:76px}.cover h1{font-size:46px}.num b{font-size:30px}}
+@media (min-width:1440px){.wrap{max-width:1280px}body{font-size:19px}.bub{font-size:20.5px;padding:10px 16px}.ep{padding:26px 28px 28px}.ep h2{font-size:34px}.ep .subt{font-size:16px}.who{flex-basis:92px;font-size:12.5px}.who svg{width:88px;height:88px}.cover h1{font-size:54px}.cover .kick{font-size:20px}.cover .cast svg{width:96px;height:96px}.num b{font-size:34px}.num span{font-size:14px}.g4{gap:16px}.panel{padding:14px}.panel .cap{font-size:15px}.box h3{font-size:20px}.law,.src{font-size:15px}.bar{grid-template-columns:200px 1fr 70px;font-size:16px}.bar .tr{height:24px}.card b{font-size:36px}.card span{font-size:15px}.chk li{font-size:16px}.zt-nav{font-size:16px}}
+@media print{.theme-btn{display:none}}
+</style>
+<style>
+.zt-nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;justify-content:space-between;background:var(--paper2);border-bottom:3px solid var(--ink);padding:8px 14px;font-family:'Jua',sans-serif;font-size:14px}
+.zt-nav a{color:var(--ink);text-decoration:none;border:2px solid var(--ink);border-radius:16px;padding:1px 10px;background:var(--paper)}
+.zt-nav span{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.zt-end{padding-top:0}
+.zt-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:#ffd23f;color:#161616;border:3px solid var(--ink);border-radius:6px;padding:14px 16px;box-shadow:5px 5px 0 var(--shadow);margin-right:6px}
+.zt-cta b{font-family:'GmarketSans',sans-serif;font-weight:400;font-size:19px}
+.zt-cta span{font-size:13.5px}
+.zt-btn{background:#161616;color:#fff;text-decoration:none;font-family:'Jua',sans-serif;border-radius:5px;padding:7px 14px}
+.zt-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 50px}
+.zt-links a{color:var(--ink);text-decoration:none;border:2px solid var(--ink);border-radius:5px;padding:4px 12px;font-family:'Jua',sans-serif;background:var(--paper2)}
+.zt-like{display:flex;align-items:center;gap:12px;margin:18px 0 0;flex-wrap:wrap}
+.zt-like button{border:2.5px solid var(--ink);background:var(--paper2);color:var(--ink);border-radius:22px;padding:6px 16px;font-family:'Jua',sans-serif;font-size:16px;cursor:pointer}
+.zt-like button.on{background:#ffd23f;color:#161616}
+.zt-like span{font-size:13px;color:var(--sub)}
+@media print{.zt-nav,.zt-end{display:none}}
+.kc{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--soft);padding:0 5px;border-radius:4px;white-space:nowrap}
+.tb{width:100%;border-collapse:collapse;margin:10px 0;font-size:.95em;background:var(--paper)}.tb th,.tb td{border:2.5px solid var(--ink);padding:7px 8px;text-align:center;word-break:keep-all}.tb th{background:var(--yellow);color:#161616;font-family:'Jua';font-weight:400}.tb tr:nth-child(odd) td{background:var(--soft)}
+</style>
+</head>
+<body>
+<div style="background:#161616;color:#fffdf7;font-size:12.5px;text-align:center;padding:6px 10px;font-family:'Gowun Dodum',sans-serif">제공 <a href="https://www.zenielinnovation.co.kr" target="_blank" rel="noopener" style="color:#ffd23f;font-weight:700;text-decoration:none">㈜제니엘이노베이션</a></div>
+<nav class="zt-nav"><a href="../index.html" data-zt-back>← 제니툰</a><span>📰 특별편 · 025화</span><a href="025.pdf" class="zt-pdf">PDF</a></nav>
+<button class="theme-btn" onclick="toggleTheme()">☀︎ / ☾</button>
+<div class="wrap" id="app"></div>
+<div class="wrap zt-end"><div class="zt-cta"><div><b>퇴사·이직 서류부터 현장 인사노무 운영까지 함께</b><br><span>아웃소싱·인재파견·채용대행·고용서비스 운영 상담</span></div>
+<a class="zt-btn" href="../index.html?consult=1&from=025%ED%99%94">💬 상담 문의하기</a></div>
+<div class="zt-like" id="ztLike" hidden><button type="button" onclick="ztLike()">👍 도움됐어요 <b id="ztLikeN"></b></button><span id="ztViews"></span></div>
+<div class="zt-links"><a href="../index.html">🏠 제니툰 목록</a><a href="025.pdf">📄 PDF 저장</a><a href="../index.html#news">📰 노동뉴스툰 더보기</a></div></div>
+
+
+<script>
+/* ---------- 오리지널 캐릭터 SVG (가상 인물) ---------- */
+const CH={
+  nomusa:{name:'도 노무사',skin:'#efc8a4',hair:'#9a9a9a',style:'side',acc:'glasses',shirt:'#4b5563'},
+  hr:{name:'한결 대리',skin:'#f6d3b3',hair:'#40261a',style:'long',acc:'none',shirt:'#8b5cf6'},
+  banjang:{name:'현장 반장',skin:'#e9bf98',hair:'#2a2a2a',style:'short',acc:'badge',shirt:'#f08c00'},
+  dev:{name:'개발팀 책임',skin:'#f1cfae',hair:'#1f2937',style:'neat',acc:'lanyard',shirt:'#0f766e'},
+  a:{name:'A씨',skin:'#f4d0b0',hair:'#3a2a20',style:'bob',acc:'apron',shirt:'#0891b2'},
+  boss:{name:'매장 사장님',skin:'#e6bd97',hair:'#555',style:'bald',acc:'apron',shirt:'#7c2d12'},
+  bot:{name:'안내로봇 체키',bot:true}
+};
+function face(k,mood='calm'){
+  const c=CH[k];
+  if(c.bot){
+    const eye= mood==='shock'?'<circle cx="30" cy="40" r="6" fill="#161616"/><circle cx="50" cy="40" r="6" fill="#161616"/>'
+      :'<rect x="24" y="36" width="12" height="8" rx="3" fill="#161616"/><rect x="44" y="36" width="12" height="8" rx="3" fill="#161616"/>';
+    const m= mood==='shock'?'<ellipse cx="40" cy="56" rx="5" ry="6" fill="#161616"/>':'<path d="M30 54 Q40 62 50 54" stroke="#161616" stroke-width="3" fill="none"/>';
+    return `<svg viewBox="0 0 80 80"><line x1="40" y1="8" x2="40" y2="18" stroke="#161616" stroke-width="3"/><circle cx="40" cy="7" r="4" fill="#e2403a" stroke="#161616" stroke-width="2"/><rect x="14" y="18" width="52" height="48" rx="12" fill="#ffd23f" stroke="#161616" stroke-width="3"/><rect x="20" y="28" width="40" height="34" rx="8" fill="#fff" stroke="#161616" stroke-width="2"/>${eye}${m}<rect x="8" y="34" width="6" height="14" rx="2" fill="#2f6fd6" stroke="#161616" stroke-width="2"/><rect x="66" y="34" width="6" height="14" rx="2" fill="#2f6fd6" stroke="#161616" stroke-width="2"/></svg>`;
+  }
+  const S='#161616';
+  let hair='';
+  switch(c.style){
+    case 'short': hair=`<path d="M18 38 Q18 14 40 14 Q62 14 62 38 Q58 24 40 24 Q26 24 18 38Z" fill="${c.hair}"/>`;break;
+    case 'side': hair=`<path d="M18 38 Q16 16 40 15 Q64 16 62 36 Q52 22 30 26 Q22 28 18 38Z" fill="${c.hair}"/>`;break;
+    case 'bob': hair=`<path d="M15 50 Q12 14 40 13 Q68 14 65 50 L58 50 Q60 26 40 24 Q20 26 22 50Z" fill="${c.hair}"/>`;break;
+    case 'bald': hair=`<path d="M19 36 Q20 30 24 30 L24 40 Z M61 36 Q60 30 56 30 L56 40Z" fill="${c.hair}"/>`;break;
+    case 'long': hair=`<path d="M14 66 Q10 14 40 13 Q70 14 66 66 L58 66 Q62 28 40 24 Q18 28 22 66Z" fill="${c.hair}"/>`;break;
+    case 'neat': hair=`<path d="M18 36 Q18 14 40 14 Q62 14 62 36 Q60 22 46 21 L44 26 Q30 22 18 36Z" fill="${c.hair}"/>`;break;
+  }
+  let brows='',eyes='',mouth='',extra='';
+  const ey=40;
+  if(mood==='angry'){brows=`<path d="M26 31 L36 35 M54 31 L44 35" stroke="${S}" stroke-width="3"/>`;}
+  else if(mood==='sad'){brows=`<path d="M26 34 L35 31 M54 34 L45 31" stroke="${S}" stroke-width="2.5"/>`;}
+  else if(mood==='shock'){brows=`<path d="M26 29 Q31 26 36 29 M44 29 Q49 26 54 29" stroke="${S}" stroke-width="2.5" fill="none"/>`;}
+  else {brows=`<path d="M27 32 Q31 30 35 32 M45 32 Q49 30 53 32" stroke="${S}" stroke-width="2.5" fill="none"/>`;}
+  if(mood==='shock'){eyes=`<circle cx="31" cy="${ey}" r="4.5" fill="#fff" stroke="${S}" stroke-width="2"/><circle cx="31" cy="${ey}" r="2" fill="${S}"/><circle cx="49" cy="${ey}" r="4.5" fill="#fff" stroke="${S}" stroke-width="2"/><circle cx="49" cy="${ey}" r="2" fill="${S}"/>`;mouth=`<ellipse cx="40" cy="56" rx="5" ry="6" fill="${S}"/>`;}
+  else if(mood==='happy'){eyes=`<path d="M27 41 Q31 36 35 41 M45 41 Q49 36 53 41" stroke="${S}" stroke-width="3" fill="none"/>`;mouth=`<path d="M30 52 Q40 63 50 52 Z" fill="${S}"/>`;}
+  else {eyes=`<circle cx="31" cy="${ey}" r="3" fill="${S}"/><circle cx="49" cy="${ey}" r="3" fill="${S}"/>`;
+    mouth= mood==='sad'?`<path d="M32 57 Q40 51 48 57" stroke="${S}" stroke-width="3" fill="none"/>`: mood==='angry'?`<path d="M32 56 L48 56" stroke="${S}" stroke-width="3"/>`:`<path d="M32 53 Q40 60 48 53" stroke="${S}" stroke-width="3" fill="none"/>`;}
+  if(c.acc==='glasses') extra+=`<circle cx="31" cy="${ey}" r="7" fill="none" stroke="${S}" stroke-width="2.2"/><circle cx="49" cy="${ey}" r="7" fill="none" stroke="${S}" stroke-width="2.2"/><path d="M38 ${ey} L42 ${ey}" stroke="${S}" stroke-width="2"/><path d="M33 49 Q40 46 47 49" stroke="#9a9a9a" stroke-width="3" fill="none"/>`;
+  let body=`<path d="M10 80 Q12 64 40 64 Q68 64 70 80Z" fill="${c.shirt}" stroke="${S}" stroke-width="2.5"/>`;
+  if(c.acc==='badge') body+=`<path d="M52 69 l5 0 l2 4 l-4.5 3 l-4.5 -3Z" fill="#ffd23f" stroke="${S}" stroke-width="1.5"/>`;
+  if(c.acc==='lanyard') body+=`<path d="M30 64 L40 76 L50 64" stroke="#ffd23f" stroke-width="3" fill="none"/><rect x="36" y="74" width="8" height="6" fill="#fff" stroke="${S}" stroke-width="1.5"/>`;
+  if(c.acc==='apron') body+=`<rect x="28" y="68" width="24" height="12" fill="#fff" stroke="${S}" stroke-width="2"/>`;
+  if(c.acc==='tie') body+=`<path d="M37 64 L43 64 L41.5 69 L44 78 L40 80 L36 78 L38.5 69Z" fill="#e2403a" stroke="${S}" stroke-width="1.5"/>`;
+  return `<svg viewBox="0 0 80 80">${body}<ellipse cx="40" cy="42" rx="22" ry="24" fill="${c.skin}" stroke="${S}" stroke-width="2.5"/>${hair}<circle cx="24" cy="50" r="3.5" fill="#f59e9e" opacity=".6"/><circle cx="56" cy="50" r="3.5" fill="#f59e9e" opacity=".6"/>${brows}${eyes}${mouth}${extra}</svg>`;
+}
+/* ---------- 컴포넌트 ---------- */
+function S(k,mood,name,text,o={}){
+  return `<div class="scene ${o.rev?'rev':''}"><div class="who">${face(k,mood)}${name||CH[k].name}</div><div class="bub ${o.shout?'shout':''}">${text}${o.note?`<small>${o.note}</small>`:''}</div></div>`;
+}
+function P(cap,body,o={}){return `<div class="panel ${o.wide?'wide':''}">${cap?`<div class="cap">${cap}</div>`:''}${o.fx?`<div class="fx">${o.fx}</div>`:''}${body}</div>`;}
+function WHO(list){return `<div class="chips">${list.map(([n,h])=>`<span class="chip ${h?'hl':''}">${n}</span>`).join('')}</div>`;}
+function bars(rows,max){return `<div class="bars">${rows.map(([l,v,u,c])=>`<div class="bar"><span>${l}</span><div class="tr"><div class="fl ${c||''}" style="width:${Math.max(4,v/max*100)}%"></div></div><b>${v}${u}</b></div>`).join('')}</div>`;}
+function EP(tag,title,sub,body,cls=''){return `<section class="ep ${cls}"><span class="eptag">${tag}</span><h2>${title}</h2>${sub?`<p class="subt">${sub}</p>`:''}${body}</section>`;}
+
+
+/* ---------- 본문 ---------- */
+let H='';
+const SRC_URL='https://www.youtube.com/watch?v=5bDvZ9dR-IM';
+const R_LAW='https://www.law.go.kr/법령/고용보험법';
+const R_RULE='https://www.law.go.kr/법령/고용보험법시행규칙';
+const R_W24='https://www.work24.go.kr';
+const A=(u,t)=>`<a href="${u}" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">${t}</a>`;
+const TB=(head,rows)=>`<div style="overflow-x:auto"><table class="tb"><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+
+/* 표지 */
+H+=`<section class="ep cover"><div class="burst"></div>
+<div class="kick">제니툰 특별편 · 노동뉴스툰</div>
+<h1>아파서 퇴사했는데<br>실업급여가 안 된다고요?</h1>
+<div class="kick">질병 퇴사 실업급여 — 요건 두 가지와 뒤집힌 재심사 사례</div>
+<div class="cast">${face('bot','happy')}${face('hr','shock')}${face('nomusa','calm')}${face('banjang','calm')}</div>
+<div class="nums">
+ <div class="num"><b>2가지</b><span>의사 소견 + 퇴사를 피하려 한 노력</span></div>
+ <div class="num"><b>13주</b><span>실무에서 요구하는 치료 필요 기간(영상 설명)</span></div>
+ <div class="num"><b>3가지</b><span>사례에서 고용센터가 든 거절 이유</span></div>
+ <div class="num"><b>4개월+</b><span>사례 근로자가 퇴사 전 치료받은 기간</span></div>
+ <div class="num"><b>한 줄</b><span>결과를 가른 사업주 확인서 체크와 의견란</span></div>
+ <div class="num"><b>90일</b><span>심사·재심사 청구 기한(고용보험법 제87조)</span></div>
+</div>
+<div class="by">작성 · ㈜제니엘이노베이션 &nbsp;|&nbsp; 2026.11.30</div>
+</section>`;
+
+/* 원작 안내 */
+H+=`<div class="box blue" style="margin:0 6px 30px 0"><h3>🎬 원작 영상 안내</h3>
+<p style="margin:0">이 웹툰은 유튜브 <b>‘민승기노무사’</b> 채널의 「질병퇴사 실업급여 신청 요건 완벽 분석｜아파서 퇴사했는데 거절?」(2026.10.17 게시, 10분 55초)을 영상 순서대로 요약·재구성했습니다. 법령 조문은 따로 대조했고, 확인하지 못한 내용은 <b>(전언)</b>으로 표시했습니다.</p>
+<p style="margin:8px 0 0">${A(SRC_URL,'▶ 원작 영상 보러 가기')} &nbsp;·&nbsp; ${A(R_LAW,'📑 고용보험법')} &nbsp;·&nbsp; ${A(R_RULE,'📑 고용보험법 시행규칙 별표 2')} &nbsp;·&nbsp; ${A(R_W24,'🏛️ 고용24')}</p>
+<p class="tagline" style="margin:8px 0 0">※ 실제 사례를 바탕으로 한 설명이며 <b>결과는 사안마다 달라질 수 있습니다.</b> 수급자격은 거주지 관할 고용센터가 서류와 사실관계를 종합해 판단합니다. 이 회차는 일반 정보이며 법률 자문이 아닙니다.</p></div>`;
+
+/* EP.0 */
+H+=EP('EP.0','아프면 당연히 받는 줄 알았는데','00:00~01:06 도입 · 오늘의 순서',
+`${S('bot','happy','','안녕하세요, 안내로봇 <b>체키</b>예요! 오늘은 퇴사 상담에서 자주 나오는 질문, <b>질병 퇴사와 실업급여</b>예요.')}
+${S('hr','shock','','몸이 아파서 그만둔 직원이 고용센터에서 “안 된다”는 답을 들었대요. 아파서 나간 건데 왜죠?',{rev:true})}
+${S('nomusa','calm','','흔한 오해예요. <mark>아프다는 사실만으로는</mark> 수급자격이 나오지 않아요. 준비 없이 사직하면 <b>자기 사정에 따른 퇴사</b>로 분류돼 한 푼도 못 받는 일이 많아요.')}
+${S('hr','sad','','그럼 어떻게 준비해야 하고, 이미 거절당했으면 어떻게 해야 하나요?',{rev:true})}
+<div class="box"><h3>🧭 오늘의 순서</h3><ul>
+<li>① 질병 퇴사 실업급여의 <b>필수 요건 두 가지</b></li>
+<li>② 실무에서 <b>가장 많이 막히는 지점</b></li>
+<li>③ 불인정을 뒤집은 <b>고용보험심사위원회 재심사 사례</b></li>
+<li>④ 기록 없이 퇴사했을 때의 <b>대처법</b></li>
+</ul></div>
+<div class="law"><b>법령 확인(작성자)</b> · 자기 사정으로 이직하면 원칙적으로 수급자격이 제한되지만(고용보험법 제58조), 시행규칙 별표 2가 정한 ‘정당한 이직 사유’에 해당하면 예외입니다. 질병·부상은 <b>별표 2 제9호</b>: 주어진 업무 수행이 곤란하고, 기업 사정상 <b>업무 전환이나 휴직이 허용되지 않아</b> 이직한 것이 <b>의사 소견서·사업주 의견 등으로 객관적으로 인정</b>되는 경우.</div>`);
+
+/* EP.1 */
+H+=EP('EP.1','요건 ① 의사의 진단서·소견서','01:06~02:14 서류에 들어가야 할 내용',
+`${S('nomusa','calm','','요건은 <b>두 가지</b>이고, 하나라도 빠지면 원칙적으로 인정되지 않아요. 첫째는 <b>의사의 진단서나 소견서</b>예요.')}
+${S('hr','calm','','심리상담소 확인서 같은 것도 되나요?',{rev:true})}
+${S('nomusa','calm','','안 돼요. <b>병원 의사가 발급한 공식 서류</b>여야 해요. 그리고 그 안에 담겨야 할 내용이 있어요.')}
+<div class="g4">
+${P('📄 들어가야 할 내용 ①',`<p style="margin:0"><b>최소 13주 이상</b> 치료가 필요하다는 예상 치료 기간</p>`,{fx:'13주'})}
+${P('📄 들어가야 할 내용 ②',`<p style="margin:0">질병·통증 때문에 <b>일상생활이나 기존 업무 수행이 어렵고</b>, 안정적인 치료가 필요하다는 소견</p>`)}
+</div>
+${S('bot','calm','','왜 13주냐면, 영상 설명으로는 고용센터 실업급여 <b>업무 매뉴얼</b>이 “3개월(13주) 이상 진료가 필요하고 일상생활도 어려운 정도”일 때 정당한 사유로 보라고 하기 때문이래요.')}
+${S('nomusa','sad','','그래서 “허리가 아프다”, “팔꿈치에 염증이 있다” 정도의 가벼운 진단서만 내면 며칠 쉬면 낫는 병으로 보고 바로 거절하는 일이 많아요.',{rev:true})}
+<p class="tagline">※ ‘13주’는 법령 조문의 숫자가 아니라 고용센터 실무 기준으로 설명되는 내용입니다(영상 설명 · 매뉴얼 원문은 작성자가 확인하지 못함). 법령은 “업무 수행이 곤란”함이 의사 소견서 등으로 객관적으로 인정될 것을 요구합니다(시행규칙 별표 2 제9호).</p>`);
+
+/* EP.2 */
+H+=EP('EP.2','요건 ② 이직회피노력','02:14~02:55 사직서보다 먼저 할 일',
+`${S('nomusa','calm','','둘째가 첫째보다 더 중요해요. <b>이직회피노력</b>, 곧 퇴사를 피하려고 끝까지 애썼다는 사실이에요.')}
+${S('hr','calm','','구체적으로 뭘 해야 하는데요?',{rev:true})}
+<div class="flow">
+<div>의사 소견서 발급</div><div class="k">사직서 내기 전<br>회사에 요청</div><div>병가·휴직<br>또는<br>가벼운 업무로 전환</div><div>회사가 거부</div><div class="k">부득이한 퇴사</div>
+</div>
+${S('nomusa','calm','','소견서를 받았으면 사직서부터 내지 말고, 회사에 <b>공식적으로</b> 요청해야 해요. “치료를 위해 병가나 휴직을 달라, 아니면 몸에 무리가 덜 가는 일로 바꿔 달라”고요.')}
+${S('banjang','calm','','현장에서는 “사람이 없어서 휴직도 안 되고 바꿔 줄 일도 없다”는 답이 돌아오곤 하지요.',{rev:true})}
+${S('nomusa','calm','','바로 그렇게 <b>요청했는데 거부당해서</b> 어쩔 수 없이 그만둔 경우에 실업급여가 가능해요. 요청과 거부, 이 두 가지가 확인돼야 해요.')}`);
+
+/* EP.3 */
+H+=EP('EP.3','회사가 휴직을 줬다면','02:55~03:35 휴직 승인 · 연장 · 거절',
+`${S('hr','calm','','반대로 회사가 “한 달 쉬면서 치료받고 오라”고 휴직을 승인하면요?')}
+${S('nomusa','calm','','그때는 원칙적으로 <b>받은 휴직을 먼저 다 써야</b> 해요. 쓸 수 있는 휴직이 있는데 그냥 나가면 개인 선택으로 본 퇴사가 돼서 실업급여가 나오지 않아요.',{rev:true})}
+<ul class="tl">
+<li><span class="d">1단계</span><br>회사가 승인한 휴직 기간을 치료에 모두 사용</li>
+<li><span class="d">2단계</span><br>끝났는데도 낫지 않았다면 병원에서 <b>추가 치료가 필요하다는 소견서</b>를 새로 발급</li>
+<li><span class="d">3단계</span><br>그 소견서로 회사에 <b>휴직 연장</b>을 다시 신청</li>
+<li class="now"><span class="d">4단계</span><br>회사가 “더 이상의 연장은 어렵다”고 거절 → 이때 비로소 정당한 질병 퇴사로 인정</li>
+</ul>
+${S('bot','calm','','여기까지가 법과 매뉴얼이 정한 <b>원칙</b>이에요.')}`);
+
+/* EP.4 */
+H+=EP('EP.4','현실에서는 여기서 막힌다','03:35~04:42 짧은 휴직 · 소규모 사업장 · 체크 한 줄',
+`${S('nomusa','sad','','그런데 실무에서는 이 원칙을 지키기 어려운 상황이 자주 생겨요.')}
+<div class="g4">
+${P('😓 막히는 지점 ①',`<p style="margin:0">의사는 <b>석 달 이상</b> 치료가 필요하다는데, 회사는 <b>일주일 남짓</b> 짧은 휴직만 주면서 눈치를 준다.</p>`)}
+${P('😓 막히는 지점 ②',`<p style="margin:0">직원 몇 명뿐인 <b>소규모 사업장·영세 식당·매장</b>. 내가 빠지면 가게가 안 돌아가는 걸 아니까 <b>요청조차 꺼내지 못하고</b> 퇴사한다.</p>`)}
+${P('😓 막히는 지점 ③',`<p style="margin:0">사장님이 고용센터에 내는 <b>사업주 확인서</b>에 “휴직 요청을 받은 적 없음”이라고 <b>사실대로 체크</b>하면, 근로자는 그대로 거절당한다.</p>`,{wide:true,fx:'체크 한 줄'})}
+</div>
+${S('banjang','sad','','현장 사정상 말도 못 꺼내고 나간 사람은 구제받을 길이 아예 없는 겁니까?',{rev:true})}
+${S('nomusa','calm','','그렇지 않아요. 바로 이런 사안에서 <b>고용보험심사위원회</b>가 눈여겨볼 결정을 내렸다고 해요.')}`);
+
+/* EP.5 */
+H+=EP('EP.5','푸드코트 주방, A씨 이야기','04:42~05:58 재심사 사례와 거절 이유 세 가지',
+`${S('bot','calm','','영상이 소개한 사례예요. 대형마트 푸드코트 안, 작은 <b>튀김덮밥 음식점</b>에서 일하던 근로자 A씨 이야기예요.')}
+<ul class="tl">
+<li><span class="d">발병</span><br>무거운 조리 도구를 다루다 <b>오른쪽 팔꿈치</b>에 심한 외상과염과 인대 장애가 생김</li>
+<li><span class="d">넉 달 넘게</span><br>주사와 약으로 버팀. 밤에 잠을 못 잘 만큼 통증이 심해짐</li>
+<li><span class="d">퇴사</span><br>의사에게서 “통증이 심해 노동을 할 수 없는 상태”라는 진단을 받고 퇴사</li>
+<li class="now"><span class="d">신청</span><br>치료에 전념해 회복한 뒤 실업급여 신청 → <b>불인정</b></li>
+</ul>
+${S('a','sad','A씨','진짜 아파서 그만둔 건데… 왜 안 된다는 거죠?')}
+<div class="box red"><h3>🚫 고용센터가 든 이유 세 가지</h3><ol>
+<li>진단서에 “노동을 할 수 없다”고만 있고, <b>13주 이상이라는 예상 치료 기간</b>이 없다.</li>
+<li>퇴사 후 병원 <b>통원 기록이 한 번뿐</b>이어서 중한 병으로 보이지 않는다.</li>
+<li>사업주 확인서 체크 항목에 <b>“업무 전환이나 휴직을 요청한 바 없음”</b>으로 표시돼 있다. (가장 결정적)</li>
+</ol></div>
+${S('hr','sad','','매뉴얼대로만 보면 요건을 하나도 못 갖춘 셈이네요.',{rev:true})}
+<p class="tagline">※ 이 사례의 사실관계와 결정 내용은 영상이 전한 것으로, 작성자는 재결서 원문을 확인하지 못했습니다(전언).</p>`);
+
+/* EP.6 */
+H+=EP('EP.6','뒤집힌 결과, 첫 번째 이유','05:58~06:57 13주 문구가 없어도',
+`${S('nomusa','happy','','A씨는 포기하지 않고 <b>재심사를 청구</b>했고, 위원회는 고용센터의 불인정 처분을 <b>취소</b>했어요. 실업급여를 지급하라는 취지예요.',{shout:true})}
+${S('hr','shock','','진단서에 13주 문구가 없었는데도요?',{rev:true})}
+<div class="box blue"><h3>⚖️ 판단 이유 ① 아픈 상태는 숫자 하나로 정해지지 않는다 (요지)</h3><ul>
+<li>퇴사 전까지 <b>넉 달 넘게</b> 꾸준히 치료받고 약을 복용했다.</li>
+<li>퇴사 뒤에는 의사 처방대로 <b>집에서 자가 치료와 휴식</b>을 했고, 그 끝에 <b>완치 판정</b>을 받았다.</li>
+<li><b>사장님 스스로도</b> 근로자가 계속 통증을 호소해 더 일할 수 없는 상태였다고 인정했다.</li>
+<li>따라서 진단서에 치료 기간 숫자가 없다는 이유만으로 아픈 상태를 부정하는 것은 부당하다.</li>
+</ul></div>
+<div class="law"><b>절차 확인(작성자)</b> · 실업급여 처분에 이의가 있으면 <b>고용보험심사관에게 심사청구</b>, 그 결정에 이의가 있으면 <b>고용보험심사위원회에 재심사청구</b>를 합니다. 각각 처분·결정이 있음을 <b>안 날부터 90일 이내</b>입니다(고용보험법 제87조). 위원회의 결정은 법원 ‘판결’이 아니라 <b>재결</b>입니다.</div>`);
+
+/* EP.7 */
+H+=EP('EP.7','두 번째 이유, 형식보다 현실','06:57~08:10 이직회피노력을 보는 눈',
+`${S('hr','calm','','제일 문제였던 건 휴직이나 업무 변경을 <b>요청하지 않았다</b>는 점이잖아요.')}
+${S('nomusa','calm','','위원회는 여기서 현실적인 기준을 내놓았어요. “말로 요청했는가”라는 형식만 볼 일이 아니라는 거예요.',{rev:true})}
+<div class="g4">
+${P('🔎 함께 봐야 할 것 ①',`<p style="margin:0">그 회사의 <b>운영 여건과 직무 구조</b>상 휴직·업무 전환이 <b>현실적으로 가능한 곳</b>인가</p>`)}
+${P('🔎 함께 봐야 할 것 ②',`<p style="margin:0">요청했더라도 그것이 실제로 <b>고용을 유지하는 데 의미</b>가 있었겠는가</p>`)}
+</div>
+${S('bot','calm','','A씨 일터를 다시 볼게요. 푸드코트 입점 <b>소규모 매장</b>, 인력은 몇 명, 일은 전부 <b>조리·주방·매장 정리</b>예요.')}
+${TB(['가능했을까?','매장의 현실'],[
+['팔을 쓰지 않는 사무 업무로 배치 전환','그런 직무 자체가 없음'],
+['대체 인력 없이 장기 휴직','인원이 적어 구조적으로 불가능']])}
+${S('nomusa','calm','','그래서 위원회는 “형식적으로 요청했더라도 회사가 받아줄 가능성이 없었으니, <b>요청하지 않았다는 이유로 불이익을 줘서는 안 된다</b>”고 본 거예요(요지).')}`);
+
+/* EP.8 */
+H+=EP('EP.8','결정타, 사장님이 쓴 몇 줄','08:10~09:09 사업주 확인서 서술형 의견',
+`${S('nomusa','calm','','여기에 결정타가 있었어요. 사장님이 쓴 <b>사업주 확인서의 서술형 의견란</b>이에요.')}
+${S('hr','shock','','앞쪽 객관식에는 “휴직 요청 없음”에 체크했다면서요?',{rev:true})}
+${S('boss','calm','매장 사장님','체크는 사실대로 했습니다. 다만 뒤쪽 의견란에 제가 본 대로 적었지요.')}
+<div class="box"><h3>✍️ 사장님 의견란 (요지)</h3><ul>
+<li>팔꿈치 통증이 심해 <b>밤잠을 설칠 정도</b>였고, 매장에서도 계속 통증을 호소했다.</li>
+<li>본인이 요청했더라도 통증 때문에 <b>근로 자체가 어려운 상황</b>이었다.</li>
+<li><b>일하려는 의욕은 높았지만</b> 통증이 너무 커서 부득이하게 퇴사했다. 관계 기관에서 잘 살펴 주기 바란다.</li>
+</ul></div>
+<div class="g4">
+${P('위원회가 읽어 낸 뜻 ①',`<p style="margin:0">요청을 했든 안 했든 <b>회사 사정상 휴직·업무 전환이 불가능</b>했다.</p>`)}
+${P('위원회가 읽어 낸 뜻 ②',`<p style="margin:0">일하기 싫어 나간 게 아니라 <b>병 때문에 어쩔 수 없이</b> 퇴사했음을 사업주가 확인해 주었다.</p>`)}
+</div>
+${S('bot','happy','','체크 한 줄은 그대로였지만, <b>사실을 구체적으로 적은 몇 줄</b>이 결과를 바꾼 셈이에요.')}`);
+
+/* EP.9 */
+H+=EP('EP.9','정석, 그리고 기록이 없을 때','09:09~10:55 준비 방법 · 확인서 요청법 · 서류 싸움',
+`${S('nomusa','calm','','정리할게요. 질병으로 퇴사를 고민한다면 <b>퇴사 전에</b> 이 두 가지를 하는 게 가장 안전한 정석이에요.')}
+<div class="g4">
+${P('✅ 정석 ①',`<p style="margin:0">병원에서 <b>13주 이상 치료가 필요하다</b>는 진단서 발급</p>`)}
+${P('✅ 정석 ②',`<p style="margin:0">회사에 <b>문자·메신저·이메일</b>로 휴직·병가·업무 전환을 요청해 <b>객관적인 기록</b> 남기기</p>`)}
+</div>
+${S('hr','sad','','그런데 A씨처럼 말을 꺼낼 수조차 없는 영세 사업장이거나, 이미 기록 없이 퇴사해 버렸다면요?',{rev:true})}
+${S('nomusa','calm','','그때는 <b>사업주 확인서</b>가 생명줄이에요. 객관식 체크만 해서 내면 기계적으로 불인정이 나오기 쉬우니, 사장님께 <b>구체적 사유 기재란</b>을 채워 달라고 부탁해야 해요.')}
+<div class="box blue"><h3>📝 사장님께 적어 달라고 요청할 두 가지</h3><ol>
+<li><b>구조</b> — 소규모 현장직 위주 매장이라 가벼운 업무로 바꿔 줄 부서가 없고, 대체 인력을 구할 수 없어 <b>휴직 부여가 원천적으로 불가능</b>했다는 점</li>
+<li><b>경위</b> — 평소 근로 의욕은 높았지만 통증이 심해, 요청이 있었더라도 근무 자체가 어려워 <b>부득이하게 퇴사</b>했다는 점</li>
+</ol></div>
+${S('bot','calm','','한마디로 <b>실업급여는 서류 싸움</b>이에요. 담당자가 서류만 보고도 “퇴사 말고는 선택지가 없었구나” 하고 납득할 근거를 만들어야 해요.')}
+<p class="tagline">※ 확인서에는 <b>있었던 사실만</b> 적어야 합니다. 사실과 다른 내용을 적어 달라는 요청은 부정수급 문제로 이어질 수 있습니다(EP.10 참고).</p>`);
+
+/* EP.10 */
+H+=EP('EP.10','우리 현장에서는','작성자 정리 · 아웃소싱·파견·도급 현장의 시사점',
+`${S('banjang','calm','','물류센터나 매장 현장에서도 “아파서 그만둔다”는 말, 자주 듣습니다. 관리자는 뭘 챙겨야 합니까?')}
+${S('nomusa','calm','','세 가지를 기억하세요. <b>요청은 접수해서 기록</b>하고, <b>검토 결과를 남기고</b>, 확인서는 <b>사실대로 구체적으로</b> 쓰는 거예요.',{rev:true})}
+<div class="g4">
+${P('🗂️ 요청·검토 기록',`<ul style="margin:0;padding-left:18px"><li>통증 호소, 병가·휴직·업무 전환 요청을 <b>날짜와 함께</b> 기록</li><li>가능·불가능 판단과 그 <b>이유</b>(대체 인력, 직무 구조)도 남김</li></ul>`)}
+${P('🔁 전환 가능성',`<ul style="margin:0;padding-left:18px"><li>도급: 같은 현장 내 가벼운 공정, <b>다른 현장 배치</b> 가능 여부 검토</li><li>파견: 업무 변경은 <b>사용사업주와 협의</b>가 필요</li></ul>`)}
+${P('✍️ 확인서 작성 주체',`<ul style="margin:0;padding-left:18px"><li>파견근로자의 사업주는 <b>파견사업주</b></li><li>이직확인서·사업주 확인서는 현장 사정을 확인해 <b>우리가 작성</b></li></ul>`)}
+${P('⚠️ 사실대로',`<ul style="margin:0;padding-left:18px"><li>도와주려고 사실과 다르게 쓰면 <b>부정수급 공모</b></li><li>5년 이하 징역 또는 5천만원 이하 벌금(고용보험법 제116조 제1항)</li></ul>`,{fx:'주의'})}
+</div>
+${S('hr','calm','','병가나 휴직 규정이 회사마다 다른 것도 확인해야겠네요.')}
+${S('nomusa','calm','','맞아요. 업무와 무관한 질병의 병가·휴직은 법에 일률적으로 정해져 있지 않아 <b>취업규칙·단체협약</b>이 기준이 돼요. 규정이 없다면 “없다”는 사실도 확인서에 쓸 수 있는 구조적 사정이에요.',{rev:true})}
+<p class="tagline">※ 이 EP는 영상에 없는 작성자 정리입니다. 일하다 생긴 질병·부상이라면 실업급여와 별개로 <b>산업재해 해당 여부</b>도 함께 살펴야 합니다.</p>`);
+
+/* NUMBERS */
+H+=EP('NUMBERS','숫자로 다시 보기','영상에 나온 숫자와 법령상 기한',
+`<div class="cards">
+<div class="card"><b>2가지</b><span>의사 소견 · 이직회피노력</span></div>
+<div class="card"><b>13주</b><span>치료 필요 기간 실무 기준(영상 설명)</span></div>
+<div class="card"><b>3가지</b><span>A씨 사례의 거절 이유</span></div>
+<div class="card"><b>4개월+</b><span>A씨의 퇴사 전 치료 기간(전언)</span></div>
+<div class="card"><b>1회</b><span>A씨의 퇴사 후 통원 기록(전언)</span></div>
+<div class="card"><b>90일</b><span>심사·재심사 청구 기한(법 제87조)</span></div>
+</div>
+<p class="tagline">※ (전언)은 영상이 전한 사례 내용으로 작성자가 원문을 확인하지 못한 숫자입니다.</p>`);
+
+/* CHECK */
+H+=EP('CHECK','인사담당자·현장관리자 점검표','작성자 제안 · 질병 퇴사 상담이 들어왔을 때',
+`<div class="box"><ul>
+<li>☐ 직원이 낸 <b>진단서·소견서</b>를 접수하고 사본을 보관했는가</li>
+<li>☐ 병가·휴직·업무 전환 <b>요청을 받은 날짜와 내용</b>을 기록했는가</li>
+<li>☐ 취업규칙·단체협약의 <b>병가·휴직 규정</b>을 확인하고 안내했는가</li>
+<li>☐ 가벼운 업무나 <b>다른 현장 배치</b>가 가능한지 검토하고 결과를 남겼는가</li>
+<li>☐ 파견 현장이라면 <b>사용사업주와 협의한 내용</b>을 기록했는가</li>
+<li>☐ 휴직을 줬다면 <b>기간·연장 신청·연장 불가 사유</b>를 문서로 남겼는가</li>
+<li>☐ 사업주 확인서의 <b>체크 항목과 서술 의견</b>을 사실대로 구체적으로 썼는가</li>
+<li>☐ 이직확인서의 <b>이직 사유</b>가 실제 경위와 맞는가</li>
+<li>☐ 업무로 생긴 질병이라면 <b>산재 신청 안내</b>를 했는가</li>
+</ul></div>`);
+
+/* SUMMARY */
+H+=EP('SUMMARY','흐름 정리','요건 → 막히는 곳 → 사례 → 대처',
+`<div class="g4">
+${P('📄 요건 ①',`<ul style="margin:0;padding-left:18px"><li>병원 의사의 진단서·소견서</li><li><b>13주 이상</b> 치료 + 업무 수행 곤란</li></ul>`)}
+${P('🏃 요건 ②',`<ul style="margin:0;padding-left:18px"><li>사직 전 <b>휴직·업무 전환 요청</b></li><li>회사가 거부 → 부득이한 퇴사</li></ul>`)}
+${P('🛌 휴직을 받았다면',`<ul style="margin:0;padding-left:18px"><li>먼저 <b>다 쓰고</b></li><li>연장 신청이 거절되면 인정</li></ul>`)}
+${P('🚧 막히는 곳',`<ul style="margin:0;padding-left:18px"><li>소규모 사업장, 짧은 휴직</li><li>확인서 <b>“요청 없음”</b> 체크</li></ul>`)}
+${P('⚖️ 재심사 사례',`<ul style="margin:0;padding-left:18px"><li>숫자 문구보다 <b>치료 경과</b></li><li>형식보다 <b>현실적 가능성</b></li></ul>`)}
+${P('✍️ 대처',`<ul style="margin:0;padding-left:18px"><li>퇴사 전 <b>기록</b> 남기기</li><li>확인서 <b>서술 의견</b>을 사실대로 구체적으로</li></ul>`)}
+</div>`);
+
+/* EPILOGUE */
+H+=EP('EPILOGUE','아픈 것과 증명하는 것','서류가 사정을 말하게 하자',
+`${S('bot','happy','','오늘 이야기를 한 줄로 줄이면 <b>“아픈 사정은 기록으로 남겨야 전해진다”</b>예요.')}
+${S('hr','happy','','저는 병가·휴직 요청 접수 양식부터 만들어 둘게요. 말로만 오가면 나중에 아무것도 안 남으니까요.',{rev:true})}
+${S('banjang','happy','','저는 현장에서 아프다는 이야기가 나오면 그날 바로 적어 두겠습니다.')}
+${S('nomusa','calm','','근로자에게도 회사에도 답은 같아요. <b>있었던 일을 그대로, 구체적으로.</b> 그게 가장 안전한 길이에요.',{rev:true})}
+<p class="quote">“적자생존 — 적는 사람이 살아남는다”</p>
+<p style="text-align:center;margin:0">끝까지 읽어 주셔서 감사합니다 🙏</p>
+<div class="src">작성 · ㈜제니엘이노베이션<br>
+<b>원작</b> · 유튜브 ‘민승기노무사’ 「질병퇴사 실업급여 신청 요건 완벽 분석｜아파서 퇴사했는데 거절?」(2026.10.17) — <a href="${SRC_URL}" target="_blank" rel="noopener">${SRC_URL}</a> 의 설명을 영상 순서대로 요약·재구성했습니다. 영상의 문장을 그대로 옮기지 않았으며, 원작의 저작권은 해당 채널에 있습니다.<br>
+<b>원자료(조회 2026.11.30)</b> · <a href="${R_LAW}" target="_blank" rel="noopener">고용보험법 제58조(이직 사유에 따른 수급자격의 제한)·제87조(심사와 재심사)·제116조(벌칙)</a> · <a href="${R_RULE}" target="_blank" rel="noopener">고용보험법 시행규칙 제101조 제2항·별표 2 제9호</a><br>
+※ 등장인물은 가상의 캐릭터입니다. ‘작성자 확인’은 위 법령과 대조한 내용, ‘(전언)’은 영상이 전한 내용 가운데 따로 확인하지 못한 부분(재심사 사례의 사실관계·결정 내용, 고용센터 업무 매뉴얼의 13주 기준), ‘(요지)’는 발언·판단을 요약한 것입니다. 수급자격 인정 여부는 개별 사안의 사실관계에 따라 달라지며 관할 고용센터가 판단합니다. EP.10과 CHECK는 작성자 정리·제안이며 법률 자문이 아닙니다.</div>`);
+
+
+document.getElementById('app').innerHTML=H;
+
+function toggleTheme(){
+  const r=document.documentElement;
+  const dark = r.dataset.theme ? r.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark?'light':'dark';
+}
+</script>
+<script src="../zt-nav.js"></script>
+<script src="../firebase-config.js"></script>
+<script type="module" src="../zt-fire.js"></script>
+<script>
+const ZT_ID='025';
+async function ztPaint(){const F=window.ZT_FIRE;if(!F||!F.enabled)return;document.getElementById('ztLike').hidden=false;
+ const d=(await F.getStats([ZT_ID]))[ZT_ID]||{};document.getElementById('ztLikeN').textContent=d.likes||0;
+ document.getElementById('ztViews').textContent='👁 조회 '+(d.views||0);
+ if(F.liked(ZT_ID))document.querySelector('#ztLike button').classList.add('on');}
+async function ztLike(){const F=window.ZT_FIRE;if(await F.addLike(ZT_ID)){document.querySelector('#ztLike button').classList.add('on');ztPaint()}}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{})}
+window.addEventListener('zt-fire-ready',async()=>{if(window.ZT_FIRE.enabled){await window.ZT_FIRE.addView(ZT_ID);ztPaint()}});
+</script>
+</body>
+</html>
